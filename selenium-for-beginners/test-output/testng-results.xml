@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-03T10:23:11 EDT" name="POMTestsSuite" finished-at="2025-09-03T10:23:23 EDT" duration-ms="11990">
+    <groups>
+    </groups>
+    <test started-at="2025-09-03T10:23:11 EDT" name="DropdownPage" finished-at="2025-09-03T10:23:23 EDT" duration-ms="11990">
+      <class name="com.herokuapp.theinternet.HerokuappPOMTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:11 EDT" name="setUp" finished-at="2025-09-03T10:23:12 EDT" duration-ms="1397" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="authTest()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:12 EDT" name="authTest" finished-at="2025-09-03T10:23:13 EDT" duration-ms="1080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:13 EDT" name="tearDown" finished-at="2025-09-03T10:23:14 EDT" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:14 EDT" name="setUp" finished-at="2025-09-03T10:23:15 EDT" duration-ms="964" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="downloadTest()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:15 EDT" name="downloadTest" finished-at="2025-09-03T10:23:16 EDT" duration-ms="1149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- downloadTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:16 EDT" name="tearDown" finished-at="2025-09-03T10:23:16 EDT" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:16 EDT" name="setUp" finished-at="2025-09-03T10:23:17 EDT" duration-ms="923" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dropdownTest()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:17 EDT" name="dropdownTest" finished-at="2025-09-03T10:23:18 EDT" duration-ms="1043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdownTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:18 EDT" name="tearDown" finished-at="2025-09-03T10:23:18 EDT" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:18 EDT" name="setUp" finished-at="2025-09-03T10:23:19 EDT" duration-ms="966" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="typosTest()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:19 EDT" name="typosTest" finished-at="2025-09-03T10:23:20 EDT" duration-ms="1031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- typosTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:20 EDT" name="tearDown" finished-at="2025-09-03T10:23:20 EDT" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:20 EDT" name="setUp" finished-at="2025-09-03T10:23:21 EDT" duration-ms="897" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="uploadTest()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:21 EDT" name="uploadTest" finished-at="2025-09-03T10:23:23 EDT" duration-ms="2075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.theinternet.HerokuappPOMTest@6aeb35e6]" started-at="2025-09-03T10:23:23 EDT" name="tearDown" finished-at="2025-09-03T10:23:23 EDT" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.herokuapp.theinternet.HerokuappPOMTest -->
+    </test> <!-- DropdownPage -->
+  </suite> <!-- POMTestsSuite -->
+</testng-results>

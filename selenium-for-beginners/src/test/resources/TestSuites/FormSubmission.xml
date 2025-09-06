@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SubmissionTestsSuite" verbose="1">
+
+ <test name="FormSubmissionTest">
+   <parameter name="browser"  value="chrome"/>
+    <classes>
+       <class name="dev.selenium.FormSubmissionTest" />
+    </classes>
+  </test>
+
+  
+  
+  
+</suite>
